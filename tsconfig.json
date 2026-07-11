@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./output",
+    "target": "esnext",
+    "strict": true,
+    "sourceMap": true,
+    "skipLibCheck": true
+  }
+}
