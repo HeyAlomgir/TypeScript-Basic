@@ -22,4 +22,5 @@ console.log(multiplication(4,5))
 const fruits = ["bannana","orange","ang"];
 
 fruits.push("pannafall");
-console.log(fruits)
+console.log(fruits);
+
